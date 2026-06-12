@@ -1,6 +1,6 @@
 -- StartupSync Database Schema
-CREATE DATABASE IF NOT EXISTS startup_platform;
-USE startup_platform;
+-- CREATE DATABASE IF NOT EXISTS startup_platform;
+-- USE startup_platform;
 
 -- Users Table
 CREATE TABLE IF NOT EXISTS users (
