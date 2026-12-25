@@ -1,0 +1,2 @@
+# Block all web access to maintenance scripts (they also refuse non-CLI runs).
+Require all denied

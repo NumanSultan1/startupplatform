@@ -36,6 +36,7 @@ startupplatform/
 ├── includes/   # Header, navbar, footer, auth check, helper functions
 ├── config/     # Database connection and constants (reads env variables)
 ├── database/   # schema.sql
+├── scripts/    # Command-line maintenance scripts (blocked from the web)
 ├── assets/     # CSS, JS, images
 ├── Dockerfile
 └── docker-compose.yml
@@ -58,7 +59,9 @@ Open http://localhost:8080. The database is created from `database/schema.sql` o
 4. Serve the folder with Apache or `php -S localhost:8080`.
 
 ## 🔒 Notes
-The credentials in `docker-compose.yml` are for local development only. Use strong, private values in production.
+- The credentials in `docker-compose.yml` are for local development only. Use strong, private values in production.
+- Maintenance scripts live in `scripts/` and only run from the command line, for example `php scripts/debug_db.php`. `scripts/reset_database.php` deletes all data, so run it only on a local database.
+- Set `APP_DEBUG=1` to show PHP errors while developing. Leave it unset in production.
 
 ## 👤 Author
 **Syed Numan Shah**, BS Computer Science, COMSATS University Islamabad (Wah Campus)
