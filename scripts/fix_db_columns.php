@@ -1,5 +1,10 @@
 <?php
-require_once 'config/db.php';
+// Maintenance script: command line only. It must never be reachable from a browser.
+if (PHP_SAPI !== 'cli') {
+    http_response_code(403);
+    exit('Forbidden');
+}
+require_once __DIR__ . '/../config/db.php';
 
 echo "<h2>Collaborator - Final User Audit</h2>";
 

@@ -1,6 +1,6 @@
 <?php
 error_reporting(E_ALL);
-ini_set('display_errors', 1);
+ini_set('display_errors', getenv('APP_DEBUG') ? '1' : '0');
 
 $pageTitle = "Collaborator | The Startup Collaboration Hub";
 $activePage = "landing";

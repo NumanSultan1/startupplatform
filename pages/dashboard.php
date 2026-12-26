@@ -12,7 +12,7 @@ $activePage = "dashboard";
 
 // 1. Force Error Reporting for this session
 error_reporting(E_ALL);
-ini_set('display_errors', 1);
+ini_set('display_errors', getenv('APP_DEBUG') ? '1' : '0');
 
 require_once '../includes/header.php';
 require_once '../includes/navbar.php';
